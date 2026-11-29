@@ -1,5 +1,34 @@
 const productosCollares = [
     {
+        "id": "405",
+        "categoria": "Collares",
+        "precio": 95.0,
+        "imagen": "imagenes/collares/collares_405.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.3.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.4.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.5.webp"
+            }
+        ]
+    },
+    {
         "id": "404",
         "categoria": "Collares",
         "precio": 100.0,
@@ -116,6 +145,27 @@ const productosCollares = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/collares/collares_401.5.jpg"
+            }
+        ]
+    },
+    {
+        "id": "400",
+        "categoria": "Collares",
+        "precio": 95.0,
+        "imagen": "imagenes/collares/collares_400.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_400.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_400.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_400.3.jpg"
             }
         ]
     },
@@ -5152,6 +5202,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_400.2.jpg"
             },
             {
@@ -5169,6 +5223,10 @@ const productosCollares = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/collares/collares_404.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.2.jpg"
             },
             {
                 "tipo": "imagen",
@@ -5192,6 +5250,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.3.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_401.4.jpg"
             },
             {
@@ -5208,6 +5270,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.4.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_401.5.jpg"
             },
             {
@@ -5221,6 +5287,10 @@ const productosCollares = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/collares/collares_404.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.5.webp"
             },
             {
                 "tipo": "imagen",
@@ -7383,6 +7453,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_41.0.jpg"
             },
             {
@@ -7439,6 +7513,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.2.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_400.3.jpg"
             },
             {
@@ -7459,6 +7537,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.3.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_401.4.jpg"
             },
             {
@@ -7475,6 +7557,10 @@ const productosCollares = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.4.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/collares/collares_401.5.jpg"
             },
             {
@@ -7488,6 +7574,10 @@ const productosCollares = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/collares/collares_404.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/collares/collares_405.5.webp"
             },
             {
                 "tipo": "imagen",

@@ -681,6 +681,8 @@
 
     <!-- Scripts de Datos Tous -->
     <script src="anillostous.js"></script>
+    <script src="aretestous.js"></script>
+    <script src="collarestous.js"></script>
     <script src="dijestous.js"></script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -720,6 +722,8 @@
 
         const productosTous = [
             ...(typeof productosAnillosTous !== 'undefined' ? productosAnillosTous : []),
+            ...(typeof productosAretesTous !== 'undefined' ? productosAretesTous : []),
+            ...(typeof productosCollaresTous !== 'undefined' ? productosCollaresTous : []),
             ...(typeof productosDijesTous !== 'undefined' ? productosDijesTous : [])
         ];
 

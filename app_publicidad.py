@@ -14,7 +14,8 @@ class AppGeneradorPublicidad:
     def __init__(self, root):
         self.root = root
         self.root.title("Generador de Publicidad Estética - Joyería")
-        self.root.geometry("580x610")
+        self.root.geometry("580x680")
+        self.root.minsize(560, 620)
         self.root.config(bg="#f4f6f9")
 
         self.tareas_pandora = [
@@ -51,12 +52,14 @@ class AppGeneradorPublicidad:
 
         self.tareas_tous = [
             ("ANILLOS TOUS.xlsx", "Anillos Tous", "imagenes/TOUS/anillos_tous"),
+            ("ARETES TOUS.xlsx", "Aretes Tous", "imagenes/TOUS/aretes_tous"),
+            ("COLLARES TOUS.xlsx", "Collares Tous", "imagenes/TOUS/collares_tous"),
             ("DIJES TOUS.xlsx", "Dijes Tous", "imagenes/TOUS/dijes_tous")
         ]
 
         # --- INTERFAZ GRÁFICA ---
         frame_main = tk.LabelFrame(root, text=" Creador de Publicidad Comercial Boutique ", font=("Helvetica", 10, "bold"), bg="#f4f6f9", fg="#1F4E79", padx=15, pady=15)
-        frame_main.pack(fill="both", expand=True, padx=20, pady=20)
+        frame_main.pack(fill="both", expand=True, padx=20, pady=(15, 5))
 
         # 1. Colección
         tk.Label(frame_main, text="1. Selecciona la Colección:", bg="#f4f6f9", font=("Helvetica", 9, "bold")).pack(anchor="w", pady=(2, 2))
@@ -87,7 +90,7 @@ class AppGeneradorPublicidad:
 
         # Controles para Producto Específico (Línea y Código)
         self.frame_esp = tk.Frame(frame_main, bg="#f4f6f9")
-        
+
         tk.Label(self.frame_esp, text="Selecciona la Línea:", bg="#f4f6f9", font=("Helvetica", 9)).pack(anchor="w", pady=(4, 2))
         self.combo_lineas = ttk.Combobox(self.frame_esp, state="readonly", width=38, font=("Helvetica", 9))
         self.combo_lineas.pack(anchor="w", pady=(0, 6))
@@ -102,7 +105,7 @@ class AppGeneradorPublicidad:
         self.actualizar_lineas()
 
         btn_generar = tk.Button(root, text="Generar Publicidad Estética", bg="#1F4E79", fg="white", font=("Helvetica", 10, "bold"), padx=15, pady=8, command=self.ejecutar_generacion)
-        btn_generar.pack(pady=10)
+        btn_generar.pack(pady=(5, 15))
 
     def toggle_margen(self):
         if self.precios_var.get():
@@ -195,29 +198,26 @@ class AppGeneradorPublicidad:
                             pass
 
                 galeria_completa = []
-                
+
                 if os.path.exists(carpeta_imagenes):
                     archivos_dir = os.listdir(carpeta_imagenes)
                     for archivo_dir in archivos_dir:
                         ext = archivo_dir.split('.')[-1].lower()
                         if ext in [e.replace('.', '') for e in extensiones_validas]:
                             nombre_base = os.path.splitext(archivo_dir)[0].lower()
-                            
+
                             partes_nombre = re.split(r'[_.\-\s]+', nombre_base)
                             if str(prod_id) in partes_nombre:
                                 full_p = os.path.join(carpeta_imagenes, archivo_dir)
-                                
-                                # --- CONVERSIÓN AUTOMÁTICA INTELIGENTE DE .JXL A .JPG ---
+
                                 if full_p.lower().endswith('.jxl'):
                                     jpg_equivalente = os.path.splitext(full_p)[0] + ".jpg"
                                     if not os.path.exists(jpg_equivalente):
                                         try:
-                                            # Intentar convertir usando djxl.exe si está presente
                                             subprocess.run(["djxl.exe", full_p, jpg_equivalente], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
                                         except Exception:
                                             pass
-                                    
-                                    # Si se generó el .jpg o ya existía, usamos el .jpg para que Pillow lo lea perfectamente sin fallos
+
                                     if os.path.exists(jpg_equivalente):
                                         full_p = jpg_equivalente
 
@@ -266,7 +266,7 @@ class AppGeneradorPublicidad:
         try:
             tareas, nombre_col = self.obtener_tareas_y_nombre()
             mostrar_precios = self.precios_var.get()
-            
+
             try:
                 margen = float(self.entry_margen.get().strip() or 0) if mostrar_precios else 0.0
             except ValueError:
@@ -303,7 +303,7 @@ class AppGeneradorPublicidad:
                 if not cod_str:
                     messagebox.showerror("Error", "Ingresa un código de producto válido.")
                     return
-                
+
                 encontrado = next((p for p in productos if str(p["id"]) == cod_str and p["linea"] == linea_elegida), None)
                 if not encontrado:
                     messagebox.showerror("Error", f"No se encontró el producto con código {cod_str} en la línea '{linea_elegida}'.")
@@ -397,7 +397,7 @@ class AppGeneradorPublicidad:
                     box_w = cw - 50
                     box_h = ch - 130 if idx >= 2 else ch - 150
                     p_img.thumbnail((box_w, box_h), Image.Resampling.LANCZOS)
-                    
+
                     pw, ph = p_img.size
                     px = (cw - pw) // 2
                     py = 30
@@ -408,7 +408,7 @@ class AppGeneradorPublicidad:
             t_draw.line([30, ch - 100, cw - 30, ch - 100], fill=(235, 240, 245), width=2)
             t_draw.text((cw // 2, ch - 75), prod["linea"], fill=(120, 130, 140), font=f_lin, anchor="mm")
             t_draw.text((cw // 2, ch - 48), f"Cod. {prod['id']}", fill=(31, 78, 121), font=f_cod, anchor="mm")
-            
+
             if mostrar_precios:
                 precio_f = prod["precio_base"] * (1 + (margen / 100))
                 t_draw.text((cw // 2, ch - 22), f"Q{precio_f:.2f}", fill=(39, 134, 75), font=f_pre, anchor="mm")
@@ -434,7 +434,7 @@ class AppGeneradorPublicidad:
             f_tit = f_sub = ImageFont.load_default()
 
         draw.text((w // 2, 50), f"💎 {titulo_o_slogan} 💎" if not es_especifico else titulo_o_slogan, fill=(255, 255, 255), font=f_tit, anchor="mm")
-        
+
         sub_txt = f"Línea: {prod['linea']}    •    Código: {prod['id']}"
         if mostrar_precios:
             precio_f = prod["precio_base"] * (1 + (margen / 100))
@@ -476,9 +476,9 @@ class AppGeneradorPublicidad:
             coords_gr = []
             filas = (total - 1 + 1) // 2
             h_card = (1380 - 180 - ((filas - 1) * 20)) // filas
-            
+
             coords_gr.append((80, 180, 640, 1380))
-            
+
             for i in range(1, total):
                 col = (i - 1) % 2
                 row = (i - 1) // 2
@@ -503,7 +503,7 @@ class AppGeneradorPublicidad:
                     box_w = cw - 30
                     box_h = ch - 30
                     p_img.thumbnail((box_w, box_h), Image.Resampling.LANCZOS)
-                    
+
                     pw, ph = p_img.size
                     px = (cw - pw) // 2
                     py = (ch - ph) // 2
@@ -518,6 +518,14 @@ class AppGeneradorPublicidad:
         img.save(ruta, "JPEG", quality=95, optimize=True)
 
 if __name__ == "__main__":
-    root = tk.Tk()
-    app = AppGeneradorPublicidad(root)
-    root.mainloop()
+    try:
+        root = tk.Tk()
+        app = AppGeneradorPublicidad(root)
+        root.mainloop()
+    except Exception as e:
+        try:
+            tk._default_root = tk.Tk()
+            tk._default_root.withdraw()
+            messagebox.showerror("Error al iniciar", f"No se pudo abrir el generador:\n{e}")
+        except Exception:
+            print("Error al iniciar:", e)

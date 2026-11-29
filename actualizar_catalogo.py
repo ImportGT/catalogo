@@ -206,6 +206,24 @@ CONFIGURACIONES = [
         "header_excel": 2
     },
     {
+        "categoria": "Aretes Tous",
+        "excel": "ARETES TOUS.xlsx",
+        "js": "aretestous.js",
+        "variable_js": "productosAretesTous",
+        "prefijo": "aretes_tous",
+        "carpeta": "imagenes/TOUS/aretes_tous",
+        "header_excel": 2
+    },
+    {
+        "categoria": "Collares Tous",
+        "excel": "COLLARES TOUS.xlsx",
+        "js": "collarestous.js",
+        "variable_js": "productosCollaresTous",
+        "prefijo": "collares_tous",
+        "carpeta": "imagenes/TOUS/collares_tous",
+        "header_excel": 2
+    },
+    {
         "categoria": "Dijes Tous",
         "excel": "DIJES TOUS.xlsx",
         "js": "dijestous.js",

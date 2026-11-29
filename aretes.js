@@ -1,5 +1,93 @@
 const productosAretes = [
     {
+        "id": "583",
+        "categoria": "Aretes",
+        "precio": 65.0,
+        "imagen": "imagenes/aretes/aretes_583.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.3.jpg"
+            }
+        ]
+    },
+    {
+        "id": "582",
+        "categoria": "Aretes",
+        "precio": 75.0,
+        "imagen": "imagenes/aretes/aretes_582.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.5.jpg"
+            }
+        ]
+    },
+    {
+        "id": "581",
+        "categoria": "Aretes",
+        "precio": 70.0,
+        "imagen": "imagenes/aretes/aretes_581.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_581.webp"
+            }
+        ]
+    },
+    {
+        "id": "580",
+        "categoria": "Aretes",
+        "precio": 70.0,
+        "imagen": "imagenes/aretes/aretes_580.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.4.jpg"
+            }
+        ]
+    },
+    {
         "id": "579",
         "categoria": "Aretes",
         "precio": 65.0,
@@ -7719,6 +7807,58 @@ const productosAretes = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_58.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_581.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.5.jpg"
             }
         ]
     },
@@ -11702,6 +11842,22 @@ const productosAretes = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_581.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_59.jpg"
             },
             {
@@ -11942,6 +12098,18 @@ const productosAretes = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.2.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_502.3.jpg"
             },
             {
@@ -12174,6 +12342,18 @@ const productosAretes = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_583.3.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_502.4.webp"
             },
             {
@@ -12390,6 +12570,14 @@ const productosAretes = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_580.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.4.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_502.5.webp"
             },
             {
@@ -12511,6 +12699,10 @@ const productosAretes = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/aretes/aretes_577.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/aretes/aretes_582.5.jpg"
             }
         ]
     },

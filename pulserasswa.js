@@ -1,5 +1,178 @@
 const productosPulserasSwa = [
     {
+        "id": "45",
+        "categoria": "Pulseras Swarovski",
+        "precio": 170.0,
+        "imagen": "imagenes/SWA/pulseras_swa/pulseras_swa_45.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.5.jpg"
+            }
+        ]
+    },
+    {
+        "id": "44",
+        "categoria": "Pulseras Swarovski",
+        "precio": 170.0,
+        "imagen": "imagenes/SWA/pulseras_swa/pulseras_swa_44.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.6.jpg"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.7.webm"
+            }
+        ]
+    },
+    {
+        "id": "43",
+        "categoria": "Pulseras Swarovski",
+        "precio": 170.0,
+        "imagen": "imagenes/SWA/pulseras_swa/pulseras_swa_43.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.6.jpg"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.7.webm"
+            }
+        ]
+    },
+    {
+        "id": "42",
+        "categoria": "Pulseras Swarovski",
+        "precio": 185.0,
+        "imagen": "imagenes/SWA/pulseras_swa/pulseras_swa_42.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.6.jpg"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.7.webm"
+            }
+        ]
+    },
+    {
+        "id": "41",
+        "categoria": "Pulseras Swarovski",
+        "precio": 185.0,
+        "imagen": "imagenes/SWA/pulseras_swa/pulseras_swa_41.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.5.jpg"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.6.webm"
+            }
+        ]
+    },
+    {
         "id": "40",
         "categoria": "Pulseras Swarovski",
         "precio": 175.0,
@@ -1121,7 +1294,47 @@ const productosPulserasSwa = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/SWA/pulseras_swa/pulseras_swa_40.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.2.jpg"
             },
             {
                 "tipo": "imagen",
@@ -1129,7 +1342,47 @@ const productosPulserasSwa = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.3.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/SWA/pulseras_swa/pulseras_swa_40.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.4.jpg"
             },
             {
                 "tipo": "imagen",
@@ -1137,11 +1390,59 @@ const productosPulserasSwa = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_45.5.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/SWA/pulseras_swa/pulseras_swa_40.6.jpg"
             },
             {
                 "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_41.6.webm"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.6.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.6.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.6.jpg"
+            },
+            {
+                "tipo": "video",
                 "url": "imagenes/SWA/pulseras_swa/pulseras_swa_40.7.webm"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_42.7.webm"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_43.7.webm"
+            },
+            {
+                "tipo": "video",
+                "url": "imagenes/SWA/pulseras_swa/pulseras_swa_44.7.webm"
             }
         ]
     },
