@@ -1,5 +1,63 @@
 const productosCharmsBeadsDisney = [
     {
+        "id": "295",
+        "categoria": "Charms Beads Disney",
+        "precio": 65.0,
+        "imagen": "imagenes/charms_beads_disney/chbd_295.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.2.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.5.webp"
+            }
+        ]
+    },
+    {
+        "id": "294",
+        "categoria": "Charms Beads Disney",
+        "precio": 60.0,
+        "imagen": "imagenes/charms_beads_disney/chbd_294.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.5.jpg"
+            }
+        ]
+    },
+    {
         "id": "293",
         "categoria": "Charms Beads Disney",
         "precio": 70.0,
@@ -3948,6 +4006,14 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_290.2.webp"
             },
             {
@@ -3960,11 +4026,43 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.2.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_290.3.webp"
             },
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_292.3.jpeg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.5.webp"
             }
         ]
     },
@@ -6219,6 +6317,14 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_200.2.webp"
             },
             {
@@ -6327,6 +6433,14 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.2.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_229.3.webp"
             },
             {
@@ -6419,6 +6533,14 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.3.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_229.4.jpg"
             },
             {
@@ -6499,6 +6621,14 @@ const productosCharmsBeadsDisney = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.4.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_229.5.jpg"
             },
             {
@@ -6576,6 +6706,14 @@ const productosCharmsBeadsDisney = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads_disney/chbd_279.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_294.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads_disney/chbd_295.5.webp"
             },
             {
                 "tipo": "video",

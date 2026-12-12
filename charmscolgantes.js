@@ -1,5 +1,67 @@
 const productosCharmsColgantes = [
     {
+        "id": "1030",
+        "categoria": "Charms Colgantes",
+        "precio": 75.0,
+        "imagen": "imagenes/charms_colgantes/chc.1030.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1030.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1030.2.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1030.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1030.4.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1030.5.webp"
+            }
+        ]
+    },
+    {
+        "id": "1029",
+        "categoria": "Charms Colgantes",
+        "precio": 75.0,
+        "imagen": "imagenes/charms_colgantes/chc.1029.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_colgantes/chc.1029.6.jpg"
+            }
+        ]
+    },
+    {
         "id": "1028",
         "categoria": "Charms Colgantes",
         "precio": 70.0,

@@ -1,5 +1,92 @@
 const productosAnillos = [
     {
+        "id": "621",
+        "categoria": "Anillos",
+        "precio": 85.0,
+        "imagen": "imagenes/anillos/anillos_621.jpg",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.5.jpg"
+            }
+        ]
+    },
+    {
+        "id": "620",
+        "categoria": "Anillos",
+        "precio": 70.0,
+        "imagen": "imagenes/anillos/anillos_620.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.5.jpg"
+            }
+        ]
+    },
+    {
+        "id": "619",
+        "categoria": "Anillos",
+        "precio": 70.0,
+        "imagen": "imagenes/anillos/anillos_619.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.5.jpg"
+            }
+        ]
+    },
+    {
         "id": "618",
         "categoria": "Anillos",
         "precio": 70.0,
@@ -9013,6 +9100,46 @@ const productosAnillos = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_62.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.5.jpg"
             }
         ]
     },
@@ -9065,6 +9192,10 @@ const productosAnillos = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_610.2.webp"
             },
             {
@@ -9101,6 +9232,10 @@ const productosAnillos = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.2.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_610.3.webp"
             },
             {
@@ -9130,6 +9265,10 @@ const productosAnillos = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_618.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.3.jpg"
             },
             {
                 "tipo": "imagen",
@@ -9165,6 +9304,10 @@ const productosAnillos = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.4.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_610.5.jpg"
             },
             {
@@ -9194,6 +9337,10 @@ const productosAnillos = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_618.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.5.jpg"
             },
             {
                 "tipo": "video",
@@ -13758,7 +13905,19 @@ const productosAnillos = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_62.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.jpg"
             },
             {
                 "tipo": "imagen",
@@ -13866,6 +14025,18 @@ const productosAnillos = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.2.jpg"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_600.3.webp"
             },
             {
@@ -13935,6 +14106,18 @@ const productosAnillos = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_618.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.3.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.3.jpg"
             },
             {
                 "tipo": "imagen",
@@ -14009,6 +14192,18 @@ const productosAnillos = [
                 "url": "imagenes/anillos/anillos_618.4.jpg"
             },
             {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.4.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.4.jpg"
+            },
+            {
                 "tipo": "video",
                 "url": "imagenes/anillos/anillos_600.5.mp4"
             },
@@ -14075,6 +14270,18 @@ const productosAnillos = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/anillos/anillos_618.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_619.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_620.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/anillos/anillos_621.5.jpg"
             },
             {
                 "tipo": "video",

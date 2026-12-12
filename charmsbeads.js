@@ -1,5 +1,34 @@
 const productosCharmsBeads = [
     {
+        "id": "1022",
+        "categoria": "Charms Beads",
+        "precio": 80.0,
+        "imagen": "imagenes/charms_beads/chb_1022.webp",
+        "stockTallas": {},
+        "galeria": [
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.2.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.3.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.4.webp"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.5.jpg"
+            }
+        ]
+    },
+    {
         "id": "1021",
         "categoria": "Charms Beads",
         "precio": 65.0,
@@ -12837,11 +12866,19 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1020.2.jpg"
             },
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1021.2.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.2.webp"
             },
             {
                 "tipo": "imagen",
@@ -12853,6 +12890,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.3.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1020.4.jpg"
             },
             {
@@ -12861,11 +12902,19 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.4.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1020.5.jpg"
             },
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1021.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.5.jpg"
             },
             {
                 "tipo": "video",
@@ -18641,6 +18690,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_103.0.jpg"
             },
             {
@@ -18757,6 +18810,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.2.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.3.jpg"
             },
             {
@@ -18845,6 +18902,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.3.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.4.jpg"
             },
             {
@@ -18925,6 +18986,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.4.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.5.jpg"
             },
             {
@@ -19002,6 +19067,10 @@ const productosCharmsBeads = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1021.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.5.jpg"
             },
             {
                 "tipo": "imagen",
@@ -23278,6 +23347,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_103.0.jpg"
             },
             {
@@ -23790,6 +23863,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.2.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.3.jpg"
             },
             {
@@ -23878,6 +23955,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.3.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.4.jpg"
             },
             {
@@ -23958,6 +24039,10 @@ const productosCharmsBeads = [
             },
             {
                 "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.4.webp"
+            },
+            {
+                "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1000.5.jpg"
             },
             {
@@ -24035,6 +24120,10 @@ const productosCharmsBeads = [
             {
                 "tipo": "imagen",
                 "url": "imagenes/charms_beads/chb_1021.5.jpg"
+            },
+            {
+                "tipo": "imagen",
+                "url": "imagenes/charms_beads/chb_1022.5.jpg"
             },
             {
                 "tipo": "imagen",
